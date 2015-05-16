@@ -32,6 +32,8 @@ Qiniu.establish_connection! :access_key => 七牛帐号key,
 
 command: bin/rails console Start the Rails console`
 
+command: bin/rails console Start the Rails console`
+
 上传图片
  Picture.upload(key,bucket,path)
 
