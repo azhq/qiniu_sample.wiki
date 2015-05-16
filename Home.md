@@ -19,19 +19,18 @@ $ gem install qiniu
 
 在项目config/initializers 新建文件qiniu_sdk.rb.并添加以下代码：                                                                     
 
-  ` #!/usr/bin/env ruby`
-`require 'qiniu'`
-`Qiniu.establish_connection! :access_key => 七牛帐号key,`
-                            `:secret_key => 七牛帐号secret,`
-                            `:block_size      => 1024*1024*4,`
-                            `:chunk_size      => 1024*256,`
-                            `:tmpdir          => Dir.tmpdir + File::SEPARATOR + 'Qiniu',`
-                            `:enable_debug    => true,`
-                            `:auto_reconnect  => true,`
-                            `:max_retry_times => 3`
-
-command: bin/rails console Start the Rails console
-
+```ruby
+#!/usr/bin/env ruby
+require 'qiniu'
+Qiniu.establish_connection! :access_key => 七牛帐号key,
+                            :secret_key => 七牛帐号secret,
+                            :block_size      => 1024*1024*4,
+                            :chunk_size      => 1024*256,
+                            :tmpdir          => Dir.tmpdir + File::SEPARATOR + 'Qiniu',
+                            :enable_debug    => true,
+                            :auto_reconnect  => true,
+                            :max_retry_times => 3
+```
 上传图片
  Picture.upload(key,bucket,path)
 
