@@ -29,7 +29,7 @@ $ gem install qiniu
                             `:enable_debug    => true,`
                             `:auto_reconnect  => true,`
                             `:max_retry_times => 3`
-`
+
 command: bin/rails console Start the Rails console
 
 上传图片
